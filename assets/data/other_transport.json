@@ -1,0 +1,31 @@
+[
+  {"code":"M1A","name":"Yenikapı - Atatürk Havalimanı","type":"METRO","color":"#E2231A"},
+  {"code":"M1B","name":"Yenikapı - Kirazlı","type":"METRO","color":"#E2231A"},
+  {"code":"M2","name":"Yenikapı - Hacıosman","type":"METRO","color":"#00A859"},
+  {"code":"M3","name":"Kirazlı - Olimpiyat - Başakşehir","type":"METRO","color":"#00AEEF"},
+  {"code":"M4","name":"Kadıköy - Sabiha Gökçen Havalimanı","type":"METRO","color":"#E5197F"},
+  {"code":"M5","name":"Üsküdar - Çekmeköy - Samandıra","type":"METRO","color":"#8B5CA1"},
+  {"code":"M6","name":"Levent - Boğaziçi Üniversitesi","type":"METRO","color":"#CFB52B"},
+  {"code":"M7","name":"Mecidiyeköy - Mahmutbey","type":"METRO","color":"#ED1B7E"},
+  {"code":"M8","name":"Bostancı - Parseller","type":"METRO","color":"#005C9D"},
+  {"code":"M9","name":"Bahariye - Olimpiyat","type":"METRO","color":"#999999"},
+  {"code":"M11","name":"Gayrettepe - İstanbul Havalimanı","type":"METRO","color":"#A52A2A"},
+
+  {"code":"T1","name":"Bağcılar - Kabataş","type":"TRAM","color":"#005DAA"},
+  {"code":"T3","name":"Kadıköy - Moda","type":"TRAM","color":"#005DAA"},
+  {"code":"T4","name":"Topkapı - Habibler","type":"TRAM","color":"#005DAA"},
+  {"code":"T5","name":"Eminönü - Alibeyköy Cep Otogarı","type":"TRAM","color":"#005DAA"},
+
+  {"code":"B1","name":"Halkalı - Gebze (Marmaray)","type":"MARMARAY","color":"#00853F"},
+  {"code":"B2","name":"Bakırköy - Bahçelievler","type":"MARMARAY","color":"#00853F"},
+
+  {"code":"F1","name":"Taksim - Kabataş","type":"FUNICULAR","color":"#F47B20"},
+  {"code":"F2","name":"Tünel: Şişhane - Karaköy","type":"FUNICULAR","color":"#F47B20"},
+  {"code":"F4","name":"Boğaziçi Üniversitesi - Aşiyan","type":"FUNICULAR","color":"#F47B20"},
+
+  {"code":"BOS-KAR","name":"Kabataş - Üsküdar - Beşiktaş","type":"FERRY","color":"#00B4D8"},
+  {"code":"KAD-EM","name":"Kadıköy - Eminönü","type":"FERRY","color":"#00B4D8"},
+  {"code":"KAD-KAR","name":"Kadıköy - Karaköy","type":"FERRY","color":"#00B4D8"},
+  {"code":"PRINC","name":"Adalar Hattı (Prens Adaları)","type":"FERRY","color":"#00B4D8"},
+  {"code":"USK-EM","name":"Üsküdar - Eminönü","type":"FERRY","color":"#00B4D8"}
+]

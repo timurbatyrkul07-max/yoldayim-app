@@ -1,0 +1,70 @@
+name: yoldayim_app
+description: "İstanbul içi toplu taşıma takip uygulaması — Yoldayım"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # --- State management (управление состоянием) ---
+  # Когда у тебя есть данные что меняются (например список автобусов),
+  # Riverpod помогает их хранить и обновлять UI автоматически.
+  flutter_riverpod: ^2.6.1
+
+  # --- HTTP клиент (для запросов к API) ---
+  # Dio — это как fetch() в JavaScript, только мощнее.
+  # Через него будем дергать İBB Open Data.
+  dio: ^5.7.0
+
+  # --- Карта (İstanbul со всеми остановками) ---
+  # flutter_map — бесплатная карта (OpenStreetMap), не нужен Google API key.
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+  # Кластеризация близких маркеров в группы с числом
+  flutter_map_marker_cluster: ^1.4.0
+
+  # --- Геолокация пользователя ---
+  # Чтобы знать "где я сейчас" — показать ближайшие остановки.
+  geolocator: ^13.0.2
+  permission_handler: ^11.3.1
+
+  # --- Иконки ---
+  # Material иконок не хватит, нужны fancy bus/metro/route иконки.
+  flutter_svg: ^2.0.16
+
+  # --- Шрифт Inter (красивый sans-serif) ---
+  google_fonts: ^6.2.1
+
+  # --- Кэширование данных (чтоб не качать остановки каждый раз) ---
+  shared_preferences: ^2.3.3
+
+  # --- Локализация (TR/EN) ---
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  # Генератор иконок iOS/Android из одной 1024×1024 PNG.
+  flutter_launcher_icons: ^0.14.4
+
+# Конфиг генератора. Запуск: dart run flutter_launcher_icons
+flutter_launcher_icons:
+  image_path: "assets/icon/app_icon.png"
+  ios: true
+  android: true
+  remove_alpha_ios: true  # iOS не любит прозрачность в иконке
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/data/
+    - assets/icon/
